@@ -1,0 +1,18 @@
+header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    > nav {
+        a:hover {
+            color: red;
+        }
+        a.none {
+            color: green;
+        }
+
+    }
+}

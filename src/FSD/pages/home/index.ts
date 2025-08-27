@@ -1,3 +1,5 @@
-import Home from "./ui/Home.tsx"
+import Home from "./ui/Home"
 
-export { Home }
+export {
+    Home
+}

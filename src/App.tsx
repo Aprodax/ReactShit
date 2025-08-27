@@ -1,19 +1,17 @@
-import { useState } from "react";
-import { Home } from "@/FSD/pages/home"
+//import { useState } from "react";
+import { Navbar } from "@/FSD/shared/Navbar";
+import { Outlet } from "react-router";
+import reactLogo from "@/assets/react.svg"
 
-type Props = {
-  title: string;        // on déclare clairement le contrat des props
-};
-
-export default function App({ title }: Props) {
-  const [count, setCount] = useState<number>(0); // useState typé: un nombre
+export default function App() {
+  //const [count, setCount] = useState<number>(0); // useState typé: un nombre
 
   return (
+    <div>
+    <Navbar logo={reactLogo} title="MON SITE INTERNET" pages={['Home', 'Profile', 'Contact']} />
     <main>
-      <h1>{title}</h1>
-      <p>Compteur : {count}</p>
-      <button onClick={() => setCount(c => c + 1)}>+1</button>
-      <Home text="OUI"/>
+      <Outlet />
     </main>
+    </div>
   );
 }
